@@ -1,0 +1,34 @@
+{
+  "project": "awesome-elysia",
+  "scope": "A focused, tested guide to type-safe Bun APIs with Elysia.",
+  "resources": [
+    {
+      "title": "Elysia quick start",
+      "url": "https://elysiajs.com/quick-start",
+      "kind": "documentation",
+      "note": "Primary entry point.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Elysia tutorial",
+      "url": "https://elysiajs.com/tutorial/",
+      "kind": "documentation",
+      "note": "Use for the guided exercise.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Unit-test guide",
+      "url": "https://elysiajs.com/tutorial/features/unit-test/",
+      "kind": "documentation",
+      "note": "Use while writing or testing the example.",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "title": "Elysia source",
+      "url": "https://github.com/elysiajs/elysia",
+      "kind": "source",
+      "note": "Inspect releases and implementation details.",
+      "reviewed": "2026-12-21"
+    }
+  ]
+}
